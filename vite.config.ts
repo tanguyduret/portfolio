@@ -2,22 +2,34 @@ import path from 'path';
 import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+import { redirects } from './vercel.json';
 
-const studioPreviewRoutes: Plugin = {
-  name: 'studio-preview-routes',
-  configureServer(server) { server.middlewares.use(rewriteStudioRoute); },
-  configurePreviewServer(server) { server.middlewares.use(rewriteStudioRoute); },
+const previewRoutes: Plugin = {
+  name: 'local-preview-routes',
+  configureServer(server) { server.middlewares.use(routePreview); },
+  configurePreviewServer(server) { server.middlewares.use(routePreview); },
 };
 
-function rewriteStudioRoute(req: import('node:http').IncomingMessage, _res: import('node:http').ServerResponse, next: () => void) {
+function routePreview(req: import('node:http').IncomingMessage, res: import('node:http').ServerResponse, next: () => void) {
   const [pathname, query] = (req.url ?? '').split(/\?(.*)/s);
   const suffix = query === undefined ? '' : `?${query}`;
+  // Mirror the five exact portfolio aliases before Vite resolves directory indexes.
+  const redirect = redirects.find(rule => rule.source === pathname);
+  if (redirect) {
+    res.writeHead(redirect.permanent ? 308 : 307, {
+      Location: redirect.destination + suffix,
+      'X-Robots-Tag': 'noindex, nofollow',
+    });
+    res.end();
+    return;
+  }
   if (pathname === '/web') req.url = `/web/index.html${suffix}`;
   if (pathname === '/web/confidentialite') req.url = `/web/confidentialite.html${suffix}`;
   next();
 }
 
 export default defineConfig({
+    appType: "mpa",
     server: {
       port: 3011,
       host: '127.0.0.1',
@@ -31,7 +43,7 @@ export default defineConfig({
     plugins: [
       tailwindcss(),
       react(),
-      studioPreviewRoutes,
+      previewRoutes,
     ],
 
     resolve: {

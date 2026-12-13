@@ -6,7 +6,7 @@ A multilingual portfolio about my work in business, procurement and internationa
 
 ## About
 
-I am completing the Programme Grande École at KEDGE Business School, specialising in Operations Management, Supply Chain and Innovation. My experience spans aerospace procurement at Airbus, account management at Holidu and project management at AMS Conseil. An exchange semester in Buenos Aires gave me the opportunity to study and work with classmates in Spanish.
+I am completing the Programme Grande École at KEDGE Business School, specialising in Operations Management and Information Systems. My experience spans aerospace procurement at Airbus, account management at Holidu and project management at AMS Conseil. An exchange semester in Buenos Aires gave me the opportunity to study and work with classmates in Spanish.
 
 ## Explore the portfolio
 

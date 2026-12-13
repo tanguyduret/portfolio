@@ -1,20 +1,29 @@
 import React, { useEffect, useState } from "react";
-import { ArrowUpRight, ArrowDown, Plus, Menu, X } from "lucide-react";
+import { Plus, Menu, X } from "lucide-react";
 import { useLanguage } from "../LanguageContext";
 import { precisionContent } from "../precision-content";
 import "../precision.css";
 import { PrecisionDepartureBoard as DepartureBoard } from "./PrecisionDepartureBoard";
 import { PrecisionGlobe } from "./PrecisionGlobe";
+import { PrecisionExpertise } from "./PrecisionExpertise";
+import { ProjectIllustration } from "./ProjectIllustration";
+import { FlightSignature } from "./FlightSignature";
+
 export function PrecisionPortfolio() {
   const { language, content } = useLanguage();
   const t = precisionContent[language];
   const [menu, setMenu] = useState(false);
-  const [reduced, setReduced] = useState(
-    () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-  );
+  const [reduced, setReduced] = useState(true);
+  const [arriving, setArriving] = useState(true);
+  useEffect(() => {
+    const timer = window.setTimeout(() => setArriving(false), 960);
+    return () => window.clearTimeout(timer);
+  }, []);
   const [headerHidden, setHeaderHidden] = useState(false);
   const cv = "/" + language.toUpperCase() + "_CV_Tanguy_Duret.pdf";
-  const [section, setSection] = useState(window.location.hash.slice(1));
+  const email = "tanguy.duret@kedgebs.com";
+  const requestLetter = `mailto:${email}?subject=${encodeURIComponent(t.referenceSubject)}&body=${encodeURIComponent(t.referenceBody.join("\r\n\r\n"))}`;
+  const [section, setSection] = useState("");
   useEffect(() => {
     const sections = Array.from(document.querySelectorAll<HTMLElement>("main > section[id], footer[id]"));
     let frame = 0;
@@ -43,6 +52,7 @@ export function PrecisionPortfolio() {
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", schedule);
     const anchor = document.getElementById(window.location.hash.slice(1));
+    if(anchor) setSection(anchor.id);
     if(anchor) anchor.scrollIntoView({behavior:"instant"});
     schedule();
     return () => {window.removeEventListener("hashchange",onHash);window.removeEventListener("wheel",startManual);window.removeEventListener("touchmove",startManual);window.removeEventListener("keydown",onKey);window.removeEventListener("pointerdown",onPointer);window.removeEventListener("scroll", schedule); window.removeEventListener("resize", schedule); cancelAnimationFrame(frame);};
@@ -51,6 +61,7 @@ export function PrecisionPortfolio() {
     document.documentElement.lang = language === "es" ? "es-419" : language;
     const m = window.matchMedia("(prefers-reduced-motion: reduce)");
     const change = () => setReduced(m.matches);
+    change();
     m.addEventListener("change", change);
     return () => m.removeEventListener("change", change);
   }, [language]);
@@ -67,15 +78,46 @@ export function PrecisionPortfolio() {
         document.getElementById("pr-menu-button")?.focus();
       }
     };
+    const mobile = window.matchMedia("(max-width: 700px)");
+    const closeOnResize = () => setMenu(false);
+    mobile.addEventListener("change", closeOnResize);
     window.addEventListener("keydown", close);
-    return () => window.removeEventListener("keydown", close);
+    return () => {
+      mobile.removeEventListener("change", closeOnResize);
+      window.removeEventListener("keydown", close);
+    };
   }, [menu]);
+
+  // The open disclosure follows its button in the native tab order.
+  // Keep the desktop and pre-rendered navigation before the language links.
+  const navigation = (
+    <nav
+      id="pr-navigation"
+      aria-label={t.menu}
+      className={menu ? "is-open" : ""}
+    >
+      {[["experience",t.nav[0]], ["expertise",t.nav[2]], ["education",content.nav.education], ["projects",t.nav[1]], ["contact",t.nav[3]]].map(([id,label]) => (
+        <a key={id} href={`#${id}`} onClick={() => setMenu(false)}>
+          {label}
+        </a>
+      ))}
+    </nav>
+  );
+
   return (
-    <div className={`precision ${reduced ? "pr-reduced" : ""}`}>
+    <div className={`precision ${reduced ? "pr-reduced" : arriving ? "pr-arrival" : ""}`}>
       <a className="pr-skip" href="#main">
         {t.skip}
       </a>
-      <header className="pr-header" data-hidden={headerHidden && !menu && !reduced}>
+      <header
+        className="pr-header"
+        data-hidden={headerHidden && !menu && !reduced}
+        onBlur={event => {
+          if (menu && event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) {
+            setMenu(false);
+          }
+        }}
+      >
         <div className="pr-nav-wrap">
           <a className="pr-brand" href="#top" aria-label="Tanguy Duret">
             <span className="pr-logo">
@@ -83,18 +125,7 @@ export function PrecisionPortfolio() {
             </span>
             <span>Tanguy Duret</span>
           </a>
-          <nav
-            id="pr-navigation"
-            aria-label={t.menu}
-            className={menu ? "is-open" : ""}
-          >
-            {["experience", "projects", "expertise", "contact"].map((id, i) => (
-              <a key={id} href={`#${id}`} onClick={() => setMenu(false)}>
-                {t.nav[i]}
-                {i === 3 && <ArrowUpRight size={12} />}
-              </a>
-            ))}
-          </nav>
+          {!menu && navigation}
           <div className="pr-languages">
             {(["fr","en","es"] as const).filter(l => l !== language).map(l => <a key={l} className="pr-language" href={(l === "fr" ? "/" : "/"+l+"/") + (section ? "#"+section : "")} lang={l} aria-label={{fr:"Lire en français",en:"Read in English",es:"Leer en español"}[l]}>{l.toUpperCase()}</a>)}
           </div>
@@ -108,41 +139,43 @@ export function PrecisionPortfolio() {
           >
             {menu ? <X /> : <Menu />}
           </button>
+          {menu && navigation}
         </div>
       </header>
       <main id="main">
         <section id="top" className="pr-hero pr-wrap">
           <p className="pr-eyebrow">{t.role}</p>
           <h1>
-            <span className="pr-name">{t.title[0]}</span>
-            <span>{t.title[1]}</span>
+            <span className="pr-name">{t.title[0]}</span>{" "}
+            <span>{t.title[1]}</span>{" "}
             <em>{t.title[2]}</em>
           </h1>
           <PrecisionGlobe reduced={reduced} />
           <div className="pr-hero-bottom">
             <div>
               <p>{t.intro}</p>
-              <p className="pr-sub">{t.sub}</p>
             </div>
             <div className="pr-hero-links">
               <a className="pr-link" href="#experience">
                 {t.explore}
-                <ArrowDown size={17} />
+
               </a>
               <a
                 className="pr-quiet-link"
                 href={cv}
+                type="application/pdf"
+                hrefLang={language}
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 {t.cv}
-                <ArrowUpRight size={14} />
+
               </a>
             </div>
           </div>
           <div className="pr-departure">
             <span className="pr-eyebrow">{t.labels[0]}</span>
-            <DepartureBoard reduced={reduced} messages={t.boardMessages} />
+            <DepartureBoard reduced={reduced} />
           </div>
         </section>
         <section className="pr-section pr-wrap" id="experience">
@@ -157,7 +190,7 @@ export function PrecisionPortfolio() {
                 <i />
                 {t.now}
               </span>
-              <h3>Airbus Operations</h3>
+              <h3>Airbus</h3>
               <p>{t.buyer}</p>
               <span className="pr-small">{t.dates}</span>
             </div>
@@ -198,55 +231,61 @@ export function PrecisionPortfolio() {
             ))}
           </div>
         </section>
+        <section id="expertise" className="pr-section pr-wrap">
+          <div className="pr-heading">
+            <span className="pr-eyebrow">02 / {t.nav[2]}</span>
+            <h2>{t.expertise}</h2>
+          </div>
+          <PrecisionExpertise copy={t} reduced={reduced} />
+        </section>
+        <section id="education" className="pr-section pr-wrap">
+          <div className="pr-heading">
+            <span className="pr-eyebrow">03 / {content.nav.education}</span>
+            <h2>{t.education}</h2>
+          </div>
+          <div className="pr-education">
+            {content.education.items.map((e) => (
+              <details key={e.id}>
+                <summary>
+                  <span>
+                    <strong>{e.school}</strong>
+                    <span>{e.degree}</span>
+                  </span>
+                  <span className="pr-small">{e.period}</span>
+                  <Plus size={17} />
+                </summary>
+                <div className="pr-education-body">
+                  <p>{e.description}</p>
+                  {e.ranking && (
+                    <a
+                      className="pr-ranking"
+                      href={e.ranking.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>{e.ranking.label}</span>
+                      <span>
+                        {e.ranking.source}
+
+                      </span>
+                    </a>
+                  )}
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
         <section id="projects" className="pr-section pr-project-section">
           <div className="pr-wrap">
             <div className="pr-heading">
-              <span className="pr-eyebrow">02 / {t.nav[1]}</span>
+              <span className="pr-eyebrow">04 / {t.nav[1]}</span>
               <h2>{t.projectTitle}</h2>
               <p>{t.projectIntro}</p>
             </div>
             <div className="pr-project-grid">
               {content.projects.items.map((p, i) => (
                 <article className="pr-project" key={p.id}>
-                  <div
-                    className={`pr-diagram pr-diagram-${i}`}
-                    aria-hidden="true"
-                  >
-                    {i === 0 ? (
-                      <>
-                        <div className="pr-route">
-                          <i />
-                          <i />
-                          <i />
-                        </div>
-                        <div className="pr-diagram-labels">
-                          {t.local.map((s) => (
-                            <span key={s}>{s}</span>
-                          ))}
-                        </div>
-                      </>
-                    ) : i === 1 ? (
-                      <div className="pr-flow">
-                        {t.workflow.map((s) => (
-                          <span key={s}>{s}</span>
-                        ))}
-                      </div>
-                    ) : (
-                      <div className="pr-site-mini">
-                        <span>TD / {t.labels[4].toUpperCase()}</span>
-                        <strong>
-                          {t.labels[2]}
-                          <br />
-                          <em>{t.labels[3]}</em>
-                        </strong>
-                        <div>
-                          <i />
-                          <i />
-                          <i />
-                        </div>
-                      </div>
-                    )}
-                  </div>
+                  <ProjectIllustration index={i} copy={t} reduced={reduced} />
                   <span className="pr-eyebrow">{p.tag}</span>
                   <h3>{t.projectNames[i]}</h3>
                   <p>{p.description}</p>
@@ -274,60 +313,6 @@ export function PrecisionPortfolio() {
                 </article>
               ))}
             </div>
-          </div>
-        </section>
-        <section id="expertise" className="pr-section pr-wrap">
-          <div className="pr-heading">
-            <span className="pr-eyebrow">03 / {t.nav[2]}</span>
-            <h2>{t.expertise}</h2>
-            <p>{t.expertiseIntro}</p>
-          </div>
-          <div className="pr-expertise">
-            {t.groups.map(([title, tools, proof], i) => (
-              <article key={title}>
-                <span className="pr-number">0{i + 1}</span>
-                <h3>{title}</h3>
-                <p>{tools}</p>
-                <span className="pr-small">{proof}</span>
-              </article>
-            ))}
-          </div>
-        </section>
-        <section id="education" className="pr-section pr-wrap">
-          <div className="pr-heading">
-            <span className="pr-eyebrow">04 / {content.nav.education}</span>
-            <h2>{t.education}</h2>
-          </div>
-          <div className="pr-education">
-            {content.education.items.map((e) => (
-              <details key={e.id}>
-                <summary>
-                  <span>
-                    <strong>{e.school}</strong>
-                    <span>{e.degree}</span>
-                  </span>
-                  <span className="pr-small">{e.period}</span>
-                  <Plus size={17} />
-                </summary>
-                <div className="pr-education-body">
-                  <p>{e.description}</p>
-                  {e.ranking && (
-                    <a
-                      className="pr-ranking"
-                      href={e.ranking.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <span>{e.ranking.label}</span>
-                      <span>
-                        {e.ranking.source}
-                        <ArrowUpRight size={12} />
-                      </span>
-                    </a>
-                  )}
-                </div>
-              </details>
-            ))}
           </div>
         </section>
         <section id="beyond" className="pr-section pr-beyond">
@@ -373,32 +358,19 @@ export function PrecisionPortfolio() {
       <footer className="pr-footer" id="contact">
         <div className="pr-wrap">
           <span className="pr-eyebrow">{t.contact}</span>
-          <h2>
-            Let’s fly <em>together.</em>
-          </h2>
+          <FlightSignature reduced={reduced} />
           <div className="pr-contact">
-            <div>
-              <a className="pr-email" href="mailto:tanguy.duret@kedgebs.com">
-                tanguy.duret@kedgebs.com <ArrowUpRight />
+            <a className="pr-email" href={`mailto:${email}`}>{email}</a>
+            <div className="pr-contact-links">
+              <a href={cv} type="application/pdf" hrefLang={language} target="_blank" rel="noopener noreferrer">{t.cv}</a>
+              <a
+                href="https://www.linkedin.com/in/tanguy-duret-kedgebs"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t.linkedin}
               </a>
-              <div className="pr-contact-links">
-                <a href={cv} target="_blank" rel="noopener noreferrer">
-                  {t.cv} ↗
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/tanguy-duret-kedgebs"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  LinkedIn ↗
-                </a>
-              </div>
-            </div>
-            <div className="pr-contact-note">
-              <a href={"mailto:tanguy.duret@kedgebs.com?subject="+encodeURIComponent(t.labels[5])}>
-                {t.references}
-                <ArrowUpRight size={14} />
-              </a>
+              <a href={requestLetter}>{t.references}</a>
             </div>
           </div>
           <div className="pr-footer-bottom">

@@ -17,7 +17,7 @@ const experienceItemsFr: ExperienceItem[] = [
       "Pilotage du projet Google Business Profile : plus de 200 fiches créées ou configurées directement.",
       "Traitement de plus de 500 dossiers de vérification d’identité (KYC) avec les équipes internes et les prestataires de paiement."
     ],
-    "contribution": "80 propriétaires en portefeuille ; un projet de visibilité Google distinct auprès d’environ 1 500 partenaires."
+    "contribution": "J’ai accompagné 80 propriétaires et piloté un projet de visibilité sur Google auprès d’environ 1 500 partenaires."
   },
   {
     "id": "airbus",
@@ -58,7 +58,7 @@ const experienceItemsFr: ExperienceItem[] = [
       "FREELANCE",
       "FIELD"
     ],
-    "role": "Freelance Consultant",
+    "role": "Indépendant · Missions terrain",
     "company": "StaffMe",
     "date": "Depuis 2022",
     "location": "France",
@@ -86,7 +86,7 @@ const experienceItemsEn: ExperienceItem[] = [
       "Led the Google Business Profile project and personally created or configured over 200 profiles.",
       "Processed over 500 identity verification (KYC) cases with internal teams and payment providers."
     ],
-    "contribution": "80 property owners in my portfolio. A separate Google visibility project targeted around 1,500 partners."
+    "contribution": "I managed a portfolio of 80 property owners and led a Google visibility project covering around 1,500 partners."
   },
   {
     "id": "airbus",
@@ -127,7 +127,7 @@ const experienceItemsEn: ExperienceItem[] = [
       "FREELANCE",
       "FIELD"
     ],
-    "role": "Freelance Consultant",
+    "role": "Freelance Field Operations",
     "company": "StaffMe",
     "date": "Since 2022",
     "location": "France",
@@ -144,15 +144,15 @@ const educationItemsFr: EducationItem[] = [
     "id": "kedge",
     "tag": "Master · Achats & Supply Chain",
     "school": "KEDGE Business School",
-    "degree": "Programme Grande École · MOSI · Diplôme prévu en 2027",
+    "degree": "Programme Grande École · Master 2 · MOSI · Diplôme prévu en 2027",
     "period": "09/2023 - 06/2027",
     "location": "Bordeaux, France",
     "ranking": {
-      "label": "Top 7 des Grandes Écoles de management françaises",
-      "source": "Financial Times · European Business Schools 2023",
-      "url": "https://etudiant.kedge.edu/actualites-etudiant/kedge-29eme-meilleure-business-school-europeenne"
+      "label": "9e en France · 34e en Europe",
+      "source": "Financial Times · European Business Schools Ranking 2026",
+      "url": "https://etudiant.kedge.edu/actualites-etudiant/classement-financial-times-europe-kedge"
     },
-    "description": "Dernière année de spécialisation en Management des Opérations, Supply Chain et Innovation. Le cursus associe sourcing stratégique, analyse des coûts et gestion des risques fournisseurs."
+    "description": "En dernière année du Programme Grande École, je me spécialise en Management des opérations et systèmes d’information (MOSI). Mon échange en Argentine s’inscrit dans ce parcours international."
   },
   {
     "id": "uba",
@@ -166,7 +166,7 @@ const educationItemsFr: EducationItem[] = [
       "source": "QS World University Rankings 2025",
       "url": "https://www.prnewswire.com/mx/comunicados-de-prensa/qs-world-university-rankings-2025-las-universidades-latinoamericanas-en-las-ultimas-clasificaciones-mundiales-302163496.html"
     },
-    "description": "De février à août 2026, j’ai étudié la stratégie, le management et la négociation en espagnol à Buenos Aires."
+    "description": "De février à août 2026, j’ai étudié la stratégie, le management et la négociation en espagnol. Travailler avec mes camarades argentins m’a familiarisé avec d’autres méthodes de discussion et d’apprentissage."
   },
   {
     "id": "prepa",
@@ -184,15 +184,15 @@ const educationItemsEn: EducationItem[] = [
     "id": "kedge",
     "tag": "Master · Purchasing & Supply Chain",
     "school": "KEDGE Business School",
-    "degree": "Programme Grande École · MOSI · Expected graduation 2027",
+    "degree": "Programme Grande École · Master 2 · MOSI · Expected graduation 2027",
     "period": "09/2023 - 06/2027",
     "location": "Bordeaux, France",
     "ranking": {
-      "label": "Top 7 French Grandes Écoles of management",
-      "source": "Financial Times · European Business Schools 2023",
-      "url": "https://etudiant.kedge.edu/actualites-etudiant/kedge-29eme-meilleure-business-school-europeenne"
+      "label": "9th in France · 34th in Europe",
+      "source": "Financial Times · European Business Schools Ranking 2026",
+      "url": "https://etudiant.kedge.edu/actualites-etudiant/classement-financial-times-europe-kedge"
     },
-    "description": "Final year in Operations Management, Supply Chain and Innovation, with coursework in strategic sourcing, costs and supplier risk."
+    "description": "In the final year of the Programme Grande École, I specialise in Operations Management and Information Systems (MOSI). My exchange in Argentina is part of the programme’s international track."
   },
   {
     "id": "uba",
@@ -206,7 +206,7 @@ const educationItemsEn: EducationItem[] = [
       "source": "QS World University Rankings 2025",
       "url": "https://www.prnewswire.com/mx/comunicados-de-prensa/qs-world-university-rankings-2025-las-universidades-latinoamericanas-en-las-ultimas-clasificaciones-mundiales-302163496.html"
     },
-    "description": "From February to August 2026, I studied strategy, management and negotiation in Spanish in Buenos Aires."
+    "description": "From February to August 2026, I studied strategy, management and negotiation in Spanish. Working alongside Argentine classmates introduced me to different ways of discussing ideas and learning together."
   },
   {
     "id": "prepa",
@@ -537,7 +537,7 @@ export const translations = {
           "Creé o configuré directamente más de 200 perfiles de empresa en Google.",
           "Tramité más de 500 expedientes de verificación de identidad (KYC) con equipos internos y proveedores de servicios de pago."
         ],
-        "contribution": "Gestioné una cartera de 80 propietarios. Por separado, dirigí un proyecto de visibilidad en Google para unos 1.500 socios."
+        "contribution": "Gestioné una cartera de 80 propietarios y lideré un proyecto para mejorar la visibilidad en Google de unos 1.500 socios."
       },
       {
         "id": "airbus",
@@ -578,7 +578,7 @@ export const translations = {
           "FREELANCE",
           "FIELD"
         ],
-        "role": "Profesional independiente · Misiones puntuales",
+        "role": "Trabajo independiente · Operaciones en terreno",
         "company": "StaffMe",
         "date": "Desde 2022",
         "location": "Francia",
@@ -597,15 +597,15 @@ export const translations = {
         "id": "kedge",
         "tag": "Master · Purchasing & Supply Chain",
         "school": "KEDGE Business School",
-        "degree": "Programme Grande École · MOSI · Graduación prevista en 2027",
+        "degree": "Programme Grande École · Master 2 · MOSI · Graduación prevista en 2027",
         "period": "09/2023 - 06/2027",
         "location": "Bordeaux, France",
         "ranking": {
-          "label": "Entre las siete mejores grandes escuelas francesas de gestión",
-          "source": "Financial Times · European Business Schools 2023",
-          "url": "https://etudiant.kedge.edu/actualites-etudiant/kedge-29eme-meilleure-business-school-europeenne"
+          "label": "9.º lugar en Francia · 34.º en Europa",
+          "source": "Financial Times · European Business Schools Ranking 2026",
+          "url": "https://etudiant.kedge.edu/actualites-etudiant/classement-financial-times-europe-kedge"
         },
-        "description": "Curso el último año de la especialización en Gestión de Operaciones, Cadena de Suministro e Innovación, con materias de abastecimiento estratégico, costos y riesgos de proveedores."
+        "description": "Curso el último año del Programme Grande École con especialización en Gestión de operaciones y sistemas de información (MOSI). Mi intercambio en Argentina forma parte del recorrido internacional del programa."
       },
       {
         "id": "uba",
@@ -619,7 +619,7 @@ export const translations = {
           "source": "QS World University Rankings 2025",
           "url": "https://www.prnewswire.com/mx/comunicados-de-prensa/qs-world-university-rankings-2025-las-universidades-latinoamericanas-en-las-ultimas-clasificaciones-mundiales-302163496.html"
         },
-        "description": "De febrero a agosto de 2026 estudié estrategia, gestión y negociación en español en Buenos Aires, en contacto con otras formas de trabajar y aprender."
+        "description": "De febrero a agosto de 2026 estudié estrategia, gestión y negociación en español. Trabajar con compañeros argentinos me permitió conocer otras formas de debatir y aprender en equipo."
       },
       {
         "id": "prepa",

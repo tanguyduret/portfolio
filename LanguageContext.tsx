@@ -30,8 +30,8 @@ function detectInitialLanguage(): Language {
   return 'fr';
 }
 
-export const LanguageProvider: React.FC<PropsWithChildren<{}>> = ({ children }) => {
-  const [language, setLanguage] = useState<Language>(() => detectInitialLanguage());
+export const LanguageProvider: React.FC<PropsWithChildren<{initialLanguage?: Language}>> = ({ children, initialLanguage }) => {
+  const [language, setLanguage] = useState<Language>(() => initialLanguage ?? detectInitialLanguage());
 
   // si jamais l’URL change (rare chez toi car tu reload), on resync quand même
   useEffect(() => {

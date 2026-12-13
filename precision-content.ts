@@ -4,16 +4,15 @@ export const precisionContent = {
       "Parcours",
       "Projets",
       "Expertise",
-      "Contact"
+      "Me contacter"
     ],
-    "role": "Achats · Opérations · Data & IA",
+    "role": "Achats · Business · Opérations",
     "title": [
       "Tanguy Duret.",
       "Business.",
       "International."
     ],
-    "intro": "Après un stage aux achats chez Airbus et une expérience commerciale chez Holidu, j’ai rejoint Airbus à Toulouse. J’y travaille sur les achats de systèmes de cockpit pendant ma dernière année à KEDGE.",
-    "sub": "Chez Holidu, j’ai suivi 80 propriétaires et piloté un projet de visibilité Google pour environ 1 500 partenaires. J’ai créé ou configuré plus de 200 fiches.",
+    "intro": "Actuellement acheteur en alternance chez Airbus et étudiant en dernière année à KEDGE Business School, j'évolue à la croisée des achats, des opérations et du développement commercial, dans des environnements internationaux.",
     "explore": "Explorer mon parcours",
     "cv": "Consulter mon CV (PDF)",
     "skip": "Aller au contenu",
@@ -21,24 +20,24 @@ export const precisionContent = {
     "work": "Le terrain comme fil conducteur.",
     "workIntro": "Des fournisseurs d’Airbus aux propriétaires accompagnés chez Holidu, j’ai appris à travailler avec des interlocuteurs aux priorités différentes.",
     "now": "En cours",
-    "buyer": "Apprenti acheteur · Cockpit Systems · Toulouse",
-    "dates": "Sept. 2026 - 30 sept. 2027 · Alternance",
+    "buyer": "Acheteur en alternance · Cockpit Systems",
+    "dates": "Toulouse · Septembre 2026 à septembre 2027",
     "missions": [
       [
-        "Achats & gestion fournisseurs",
-        "Participation aux activités achats d’un périmètre industriel international, en lien avec les fournisseurs et différentes fonctions internes."
+        "Achats & relations fournisseurs",
+        "Suivi des activités achats et des enjeux d'approvisionnement, en lien avec les fournisseurs et les équipes industrielles internationales."
       ],
       [
         "Contrats & négociations",
-        "Contribution au suivi des contrats, à la préparation de dossiers contractuels et aux échanges commerciaux avec les fournisseurs."
+        "Rédaction d'avenants contractuels, chiffrage et suivi des réclamations fournisseurs, préparation des négociations commerciales."
       ],
       [
-        "Coordination transverse",
-        "Participation à des projets transverses et au suivi d’exigences fournisseurs, dans un environnement industriel exigeant et multiculturel."
+        "Pilotage & coordination internationale",
+        "Pilotage du volet achats de projets transverses et contribution aux analyses économiques avec des équipes de plusieurs pays."
       ]
     ],
     "earlier": "Mes expériences précédentes",
-    "projectTitle": "De l’idée à l’usage.",
+    "projectTitle": "Mes projets personnels",
     "projectIntro": "Accompagner des commerçants, organiser mes relances et construire ce site : trois projets que je développe en parallèle de mes études.",
     "details": "Explorer le projet",
     "approach": "Ce que j’ai construit",
@@ -63,71 +62,76 @@ export const precisionContent = {
       "Structurer",
       "Accompagner"
     ],
-    "expertise": "Des compétences qui se pratiquent.",
-    "expertiseIntro": "Des outils, mais surtout des situations dans lesquelles les utiliser.",
+    "expertise": "Mes compétences pratiques",
+    "figureQualifiers": ["", "Jusqu’à", "Environ", ""],
     "groups": [
       [
-        "Achats & fournisseurs",
-        "Contrats · Négociation · Gestion fournisseurs",
-        "Chez Airbus, j’ai travaillé sur les contrats, les réclamations et les négociations fournisseurs. Aujourd’hui, je contribue aux achats dans un environnement industriel international."
+        "Achats & opérations",
+        "5",
+        "fournisseurs industriels majeurs sur trois continents",
+        "Au cours de mes deux expériences chez Airbus, j’ai travaillé avec des fournisseurs européens, américains et asiatiques sur des enjeux contractuels, commerciaux et industriels."
       ],
       [
-        "Analyse & systèmes",
-        "Excel · Analyse de données · Automatisation",
-        "Des analyses contractuelles chez Airbus aux indicateurs commerciaux chez Holidu, j’utilise la donnée pour éclairer les décisions et structurer le suivi opérationnel."
+        "Business & gestion de projet",
+        "18",
+        "personnes coordonnées sur un même projet",
+        "Chez AMS Conseil, j’ai piloté des études clients, de la définition du besoin à la restitution des résultats, en assurant la gestion du budget et la coordination des équipes."
       ],
       [
-        "Relation & projets",
-        "Relation client · Coordination · Gestion de projet",
-        "80 partenaires suivis chez Holidu, un projet Google à plus grande échelle et des équipes allant jusqu’à 18 personnes encadrées chez AMS Conseil."
+        "Data, IA & automatisation",
+        "1 500",
+        "partenaires contactés pour améliorer leur visibilité sur Google",
+        "Chez Holidu, j'ai conçu le tableau de bord qui me permettait de suivre les contacts et les relances. J'ai également participé à l'intégration d'un assistant interne basé sur Claude. Chez Airbus, j'utilise Gemini pour faciliter mes analyses et la préparation de documents."
       ],
       [
-        "Langues & international",
-        "Français natif · Anglais C1 · Espagnol C1",
-        "Chez Airbus, je travaille chaque jour en anglais avec des équipes et fournisseurs internationaux. Mon échange universitaire à Buenos Aires m’a appris à m’adapter à d’autres façons de travailler."
+        "International & adaptabilité",
+        "3",
+        "langues de travail",
+        "Je travaille quotidiennement en anglais avec des équipes internationales chez Airbus. Mon semestre à Buenos Aires m’a également permis d’étudier et de négocier en espagnol dans un environnement multiculturel."
       ]
     ],
-    "education": "Une base solide. Un regard ouvert.",
+    "education": "Mes études",
     "beyond": "Ce qui nourrit ma curiosité.",
     "interests": [
       [
         "Aviation",
-        "Comprendre les avions et les opérations derrière chaque vol."
+        "Les avions, leur conception et toute l'organisation nécessaire pour les faire voler."
       ],
       [
         "Photographie",
-        "Observer la lumière, les compositions et les détails."
+        "Chercher le bon cadrage, observer la lumière et rapporter une autre perspective de mes voyages."
       ],
       [
         "Voyage",
-        "Découvrir d’autres contextes, cultures et façons de travailler."
+        "Découvrir d'autres façons de vivre et de travailler, et m'inspirer des cultures que je rencontre à travers le monde."
       ],
       [
-        "Construire",
-        "Transformer une idée en outil, puis l’améliorer."
+        "Création",
+        "Imaginer un projet, construire une première version, la tester et l'améliorer au fil des usages."
       ]
     ],
     "about": [
-      "La prépa m’a appris à travailler avec méthode. Mes expériences professionnelles ont renforcé cette exigence, tout en m’apprenant à m’adapter aux personnes et aux contraintes du terrain.",
-      "J’aime comprendre où un problème se pose, regarder les données, puis en discuter avec les personnes concernées. Cela m’aide à décider, avec elles, de la suite à donner.",
-      "En dehors du travail, cette curiosité se retrouve dans l’aviation, la photographie et les projets que je développe à côté. J’aime comprendre comment les choses fonctionnent et essayer de les améliorer."
+      "La prépa m'a appris à travailler avec méthode. Mes expériences chez Airbus et Holidu m'ont ensuite appris à m'adapter à des environnements, des interlocuteurs et des façons de travailler très différents.",
+      "Face à un problème, mon premier réflexe est de comprendre comment les choses fonctionnent, de regarder les données disponibles et d'échanger avec les personnes concernées.",
+      "Cette curiosité se retrouve aussi dans mes projets personnels. J'aime partir d'une idée, construire quelque chose de concret et prendre le temps de l'améliorer."
     ],
     "portrait": "Tanguy Duret dans une cabine d’avion",
-    "contact": "La suite commence par une conversation.",
-    "references": "Une lettre de recommandation sur demande",
+    "contact": "Contact",
+    "references": "Demander une lettre de recommandation",
     "access": "Réduire les animations",
     "restore": "Activer les animations",
     "labels": [
       "Departure board",
-      "Beyond procurement",
-      "Comprendre.",
-      "Construire.",
-      "Portfolio",
-      "Recommandations"
+      "Centres d’intérêt"
     ],
-    "boardMessages": [
-      "NEXT CHAPTER AHEAD",
-      "READY FOR DEPARTURE"
+    "languages": "Français natif · Anglais C1 · Espagnol C1",
+    "linkedin": "Voir mon profil LinkedIn",
+    "referenceSubject": "Demande de lettre de recommandation",
+    "referenceBody": [
+      "Bonjour Tanguy,",
+      "Je viens de consulter votre portfolio et souhaiterais recevoir votre lettre de recommandation.",
+      "Merci par avance.",
+      "Bien cordialement,"
     ]
   },
   "en": {
@@ -135,41 +139,40 @@ export const precisionContent = {
       "Experience",
       "Projects",
       "Expertise",
-      "Contact"
+      "Get in touch"
     ],
-    "role": "Procurement · Operations · Data & AI",
+    "role": "Procurement · Business · Operations",
     "title": [
       "Tanguy Duret.",
       "Business.",
       "International."
     ],
-    "intro": "After a procurement internship at Airbus and an account management role at Holidu, I’m back at Airbus in Toulouse as a cockpit systems procurement apprentice while I finish my studies at KEDGE.",
-    "sub": "At Holidu I managed 80 partner accounts and led a Google visibility project for around 1,500 partners. I personally created or configured over 200 business profiles.",
+    "intro": "Currently a procurement apprentice at Airbus and a final-year student at KEDGE Business School, I bring together experience in procurement, operations and business development within international environments.",
     "explore": "Explore my experience",
     "cv": "View my CV (PDF)",
     "skip": "Skip to content",
     "menu": "Navigation",
-    "work": "Grounded in real-world experience.",
+    "work": "What I’ve learned on the job.",
     "workIntro": "Industrial suppliers and property owners face very different pressures. Working with both taught me to ask what matters to the person across the table.",
     "now": "Current",
-    "buyer": "Procurement Apprentice · Cockpit Systems · Toulouse",
-    "dates": "Sept. 2026 - 30 Sept. 2027 · Apprenticeship",
+    "buyer": "Procurement Apprentice · Cockpit Systems",
+    "dates": "Toulouse · September 2026 to September 2027",
     "missions": [
       [
-        "Procurement & Supplier Management",
-        "I contribute to industrial procurement in an international setting, working with suppliers and colleagues across functions."
+        "Procurement & supplier relations",
+        "Tracking day-to-day procurement and supply risks with suppliers and manufacturing teams across several countries."
       ],
       [
-        "Contracts & Negotiations",
-        "I help manage contracts, prepare contract documentation and take part in commercial discussions with suppliers."
+        "Contracts & negotiations",
+        "Drafting contract amendments, calculating and tracking supplier claims, and preparing for commercial negotiations."
       ],
       [
-        "Cross-functional Coordination",
-        "I support projects across teams and help track supplier requirements in a demanding, multicultural industrial setting."
+        "International project coordination",
+        "Leading procurement on cross-functional projects and contributing to economic analysis with teams in several countries."
       ]
     ],
     "earlier": "Previous experience",
-    "projectTitle": "Ideas I’ve put to work.",
+    "projectTitle": "Personal projects",
     "projectIntro": "Alongside my studies, I help local businesses, build tools to follow up with clients and maintain this site.",
     "details": "Explore the project",
     "approach": "What I built",
@@ -194,71 +197,76 @@ export const precisionContent = {
       "Structure",
       "Support"
     ],
-    "expertise": "Skills put into practice.",
-    "expertiseIntro": "Where I’ve used these skills.",
+    "expertise": "Practical skills",
+    "figureQualifiers": ["", "Up to", "About", ""],
     "groups": [
       [
-        "Procurement & suppliers",
-        "Contracts · Negotiation · Supplier management",
-        "At Airbus, I’ve worked on contracts, claims and supplier negotiations. I now contribute to procurement in an international industrial setting."
+        "Procurement & operations",
+        "5",
+        "major industrial suppliers across three continents",
+        "Across two roles at Airbus, I worked with suppliers in Europe, the Americas and Asia on contracts, commercial negotiations and industrial operations."
       ],
       [
-        "Analysis & systems",
-        "Excel · Data analysis · Automation",
-        "I use data to guide decisions and track operations, drawing on experience analysing contracts at Airbus and commercial performance at Holidu."
+        "Business & project management",
+        "18",
+        "people coordinated on a single project",
+        "At AMS Conseil, I led research projects for clients, from defining the brief to presenting the findings. I managed budgets and coordinated the teams involved."
       ],
       [
-        "Client relations & projects",
-        "Client relations · Coordination · Project management",
-        "At Holidu, I managed 80 partner accounts and led a wider Google visibility project. At AMS Conseil, I led teams of up to 18 people."
+        "Data, AI & automation",
+        "1,500",
+        "partners contacted to help improve their visibility on Google",
+        "At Holidu, I built a dashboard to track contacts and follow-ups. I also helped integrate an internal assistant powered by Claude. At Airbus, I use Gemini to help me analyze data and prepare documents."
       ],
       [
-        "Languages & international experience",
-        "Native French · C1 English · C1 Spanish",
-        "At Airbus, I use English daily with international teams and suppliers. My university exchange in Buenos Aires helped me adapt with confidence to different ways of working."
+        "International work & adaptability",
+        "3",
+        "working languages",
+        "I work in English every day with international teams at Airbus. During my semester in Buenos Aires, I also studied and negotiated in Spanish in a multicultural setting."
       ]
     ],
-    "education": "A solid foundation. An open mind.",
-    "beyond": "What feeds my curiosity.",
+    "education": "My education",
+    "beyond": "What sparks my curiosity.",
     "interests": [
       [
         "Aviation",
-        "Understanding aircraft and the operations behind each flight."
+        "How aircraft are designed and how people work together to get them in the air."
       ],
       [
         "Photography",
-        "Observing light, composition and small details."
+        "Paying attention to light and framing, and bringing home a different view of the places I visit."
       ],
       [
         "Travel",
-        "Exploring different contexts, cultures and ways of working."
+        "Discovering different ways of living and working, and learning from the cultures I encounter."
       ],
       [
-        "Building",
-        "Turning an idea into a tool, then improving it."
+        "Creating",
+        "Taking an idea, building a first version, testing it and improving it as I see how people use it."
       ]
     ],
     "about": [
-      "Preparatory classes taught me to work methodically. My professional experience strengthened that discipline, while teaching me to adapt to different people and the realities of day-to-day work.",
-      "I like to work out where a problem starts, look at the data and talk it through with the people involved. That conversation often makes the next step clearer.",
-      "Outside work, that curiosity shows up in aviation, photography and the projects I build in my own time. I like understanding how things work and finding ways to improve them."
+      "My two years of preparatory classes taught me to work methodically. At Airbus and Holidu, I learned to adapt to very different people, working environments and ways of doing things.",
+      "When I run into a problem, I start by finding out how things work, looking at the available data and talking to the people involved.",
+      "That same curiosity drives my personal projects. I enjoy turning an idea into something tangible and taking the time to improve it."
     ],
     "portrait": "Tanguy Duret inside an aircraft cabin",
-    "contact": "The next chapter starts with a conversation.",
-    "references": "Request a professional reference letter",
+    "contact": "Contact",
+    "references": "Request a letter of recommendation",
     "access": "Reduce motion",
     "restore": "Enable motion",
     "labels": [
       "Departure board",
-      "Beyond procurement",
-      "Understand.",
-      "Build.",
-      "Portfolio",
-      "References"
+      "Beyond work"
     ],
-    "boardMessages": [
-      "NEXT CHAPTER AHEAD",
-      "READY FOR DEPARTURE"
+    "languages": "Native French · English C1 · Spanish C1",
+    "linkedin": "View my LinkedIn profile",
+    "referenceSubject": "Letter of recommendation request",
+    "referenceBody": [
+      "Hello Tanguy,",
+      "I recently visited your portfolio and would appreciate it if you could share your letter of recommendation with me.",
+      "Thank you in advance.",
+      "Best regards,"
     ]
   },
   "es": {
@@ -266,41 +274,40 @@ export const precisionContent = {
       "Trayectoria",
       "Proyectos",
       "Competencias",
-      "Contacto"
+      "Contactarme"
     ],
-    "role": "Compras · Operaciones · Datos e IA",
+    "role": "Compras · Negocios · Operaciones",
     "title": [
       "Tanguy Duret.",
-      "Negocios.",
-      "Internacionales."
+      "Business.",
+      "International."
     ],
-    "intro": "Después de unas prácticas en compras en Airbus y de gestionar cuentas en Holidu, volví a Airbus en Toulouse. Trabajo en compras de sistemas de cabina de mando mientras termino mis estudios en KEDGE.",
-    "sub": "En Holidu gestioné una cartera de 80 propietarios y lideré un proyecto de visibilidad en Google para unos 1.500 socios. Creé o configuré más de 200 perfiles de empresa.",
+    "intro": "Actualmente trabajo en el área de compras de Airbus mediante un programa de formación en alternancia y curso mi último año en KEDGE Business School. Mi experiencia combina compras, operaciones y desarrollo comercial en entornos internacionales.",
     "explore": "Conoce mi trayectoria",
     "cv": "Ver mi CV (PDF)",
     "skip": "Ir al contenido",
     "menu": "Navegación",
-    "work": "La experiencia en el terreno.",
+    "work": "Lo que aprendí en la práctica.",
     "workIntro": "Trabajar con proveedores industriales y con propietarios de alojamientos me enseñó a entender prioridades muy distintas.",
     "now": "Actualmente",
-    "buyer": "Comprador en formación · Sistemas de cabina de mando · Toulouse",
-    "dates": "Sept. 2026 - 30 sept. 2027 · Formación dual",
+    "buyer": "Comprador en formación · Cockpit Systems",
+    "dates": "Toulouse · Septiembre de 2026 a septiembre de 2027",
     "missions": [
       [
-        "Compras y gestión de proveedores",
-        "Participo en actividades de compras en un entorno industrial internacional, en colaboración con proveedores y equipos de distintas áreas."
+        "Compras y relación con proveedores",
+        "Seguimiento de las compras y de las necesidades de abastecimiento en coordinación con proveedores y equipos industriales de distintos países."
       ],
       [
         "Contratos y negociaciones",
-        "Contribuyo a la gestión de contratos, preparo documentación contractual y participo en conversaciones comerciales con proveedores."
+        "Redacción de modificaciones contractuales, cálculo y seguimiento de reclamos a proveedores y preparación de negociaciones comerciales."
       ],
       [
-        "Coordinación entre áreas",
-        "Participo en proyectos transversales y en el seguimiento de requisitos de proveedores en un entorno industrial multicultural."
+        "Coordinación internacional de proyectos",
+        "Liderazgo en compras para proyectos transversales y participación en análisis económicos con equipos de varios países."
       ]
     ],
     "earlier": "Experiencias anteriores",
-    "projectTitle": "De la idea a la práctica.",
+    "projectTitle": "Mis proyectos personales",
     "projectIntro": "Mientras estudio, acompaño a comercios locales, preparo herramientas de seguimiento y mantengo este sitio.",
     "details": "Ver el proyecto",
     "approach": "Qué desarrollé",
@@ -325,71 +332,76 @@ export const precisionContent = {
       "Organizar",
       "Acompañar"
     ],
-    "expertise": "Competencias en la práctica.",
-    "expertiseIntro": "Herramientas que he usado y situaciones en las que me han servido.",
+    "expertise": "Mis habilidades prácticas",
+    "figureQualifiers": ["", "Hasta", "Alrededor de", ""],
     "groups": [
       [
-        "Compras y proveedores",
-        "Contratos · Negociación · Gestión de proveedores",
-        "En Airbus he trabajado en contratos, reclamos y negociaciones con proveedores. Actualmente participo en compras en un entorno industrial internacional."
+        "Compras y operaciones",
+        "5",
+        "proveedores industriales clave en tres continentes",
+        "A lo largo de mis dos experiencias en Airbus, trabajé con proveedores de Europa, América y Asia en temas contractuales, comerciales e industriales."
       ],
       [
-        "Análisis y sistemas",
-        "Excel · Análisis de datos · Automatización",
-        "Tanto al analizar contratos en Airbus como al evaluar indicadores comerciales en Holidu, uso datos para orientar decisiones y dar seguimiento a las operaciones."
+        "Negocios y gestión de proyectos",
+        "18",
+        "personas coordinadas en un mismo proyecto",
+        "En AMS Conseil, dirigí estudios para clientes, desde la definición de sus necesidades hasta la presentación de los resultados. Gestioné los presupuestos y coordiné a los equipos."
       ],
       [
-        "Relación con clientes y proyectos",
-        "Relación con clientes · Coordinación · Gestión de proyectos",
-        "En Holidu gestioné una cartera de 80 socios y lideré un proyecto de visibilidad en Google de mayor alcance. En AMS Conseil dirigí equipos de hasta 18 personas."
+        "Datos, IA y automatización",
+        "1.500",
+        "socios contactados para mejorar su visibilidad en Google",
+        "En Holidu diseñé un panel para llevar el registro de los contactos y hacer seguimiento a las conversaciones. También participé en la integración de un asistente interno basado en Claude. En Airbus uso Gemini como apoyo para mis análisis y la preparación de documentos."
       ],
       [
-        "Idiomas y experiencia internacional",
-        "Francés nativo · Inglés C1 · Español C1",
-        "En Airbus trabajo a diario en inglés con equipos y proveedores internacionales. Mi intercambio universitario en Buenos Aires me ayudó a adaptarme con confianza a otras formas de trabajar."
+        "Experiencia internacional y adaptación",
+        "3",
+        "idiomas de trabajo",
+        "En Airbus trabajo a diario en inglés con equipos internacionales. Mi semestre en Buenos Aires también me permitió estudiar y negociar en español en un entorno multicultural."
       ]
     ],
-    "education": "Formación y perspectiva internacional.",
+    "education": "Mis estudios",
     "beyond": "Lo que despierta mi curiosidad.",
     "interests": [
       [
         "Aviación",
-        "Entender tanto los aviones como las operaciones detrás de cada vuelo."
+        "El diseño de los aviones y la coordinación entre las personas que hacen posible cada vuelo."
       ],
       [
         "Fotografía",
-        "Observar la luz, la composición y los detalles."
+        "Buscar el encuadre, observar la luz y volver de cada viaje con una perspectiva distinta."
       ],
       [
         "Viajes",
-        "Conocer otras culturas y formas de trabajar."
+        "Conocer otras formas de vivir y trabajar, y encontrar inspiración en las culturas que voy descubriendo."
       ],
       [
-        "Crear",
-        "Convertir una idea en una herramienta y mejorarla con el uso."
+        "Creación",
+        "Imaginar un proyecto, crear una primera versión, probarla y mejorarla a partir de su uso."
       ]
     ],
     "about": [
-      "Las clases preparatorias me enseñaron a trabajar con método. En el trabajo aprendí además a adaptar esa disciplina a las personas y a lo que ocurre sobre el terreno.",
-      "Me gusta identificar dónde surge un problema, revisar los datos y conversar con quienes lo conocen de cerca. Así resulta más fácil decidir qué hacer después.",
-      "Fuera del trabajo, esa curiosidad se refleja en la aviación, la fotografía y los proyectos que desarrollo por mi cuenta. Me gusta entender cómo funcionan las cosas y buscar maneras de mejorarlas."
+      "Los dos años de preparación para ingresar a la escuela de negocios me enseñaron a trabajar con método. En Airbus y Holidu aprendí a adaptarme a personas, entornos y formas de trabajo muy diferentes.",
+      "Cuando surge un problema, lo primero que hago es entender cómo funcionan las cosas, revisar los datos disponibles y conversar con las personas involucradas.",
+      "Esa curiosidad también está presente en mis proyectos personales. Me gusta partir de una idea, darle forma y dedicar tiempo a mejorarla."
     ],
     "portrait": "Tanguy Duret en la cabina de pasajeros de un avión",
-    "contact": "El siguiente paso empieza con una conversación.",
-    "references": "Solicitar una carta de recomendación profesional",
+    "contact": "Contacto",
+    "references": "Solicitar una carta de recomendación",
     "access": "Reducir las animaciones",
     "restore": "Activar las animaciones",
     "labels": [
       "Panel de salidas",
-      "Más allá de las compras",
-      "Entender.",
-      "Crear.",
-      "Portafolio",
-      "Referencias"
+      "Intereses"
     ],
-    "boardMessages": [
-      "PRÓXIMA ETAPA",
-      "LISTOS PARA SALIR"
+    "languages": "Francés nativo · Inglés C1 · Español C1",
+    "linkedin": "Ver mi perfil de LinkedIn",
+    "referenceSubject": "Solicitud de carta de recomendación",
+    "referenceBody": [
+      "Hola, Tanguy:",
+      "Acabo de visitar tu portafolio y me gustaría recibir tu carta de recomendación.",
+      "Muchas gracias de antemano.",
+      "Saludos cordiales,"
     ]
   }
 };

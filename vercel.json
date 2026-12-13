@@ -1,6 +1,14 @@
 {
   "headers": [
     {
+      "source": "/(web|conseil)(/.*)?",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+    },
+    {
+      "source": "/:lang(FR|EN|ES)_CV_Tanguy_Duret.pdf",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+    },
+    {
       "source": "/web/:path*",
       "headers": [
         {
@@ -55,16 +63,23 @@
       ]
     }
   ],
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/en", "destination": "/en/", "permanent": true },
+    { "source": "/en/index.html", "destination": "/en/", "permanent": true },
+    { "source": "/es", "destination": "/es/", "permanent": true },
+    { "source": "/es/index.html", "destination": "/es/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/web", "destination": "/web/index.html" },
     { "source": "/web/", "destination": "/web/index.html" },
     { "source": "/web/confidentialite", "destination": "/web/confidentialite.html" },
     {
-      "source": "/es",
+      "source": "/es/",
       "destination": "/es/index.html"
     },
     {
-      "source": "/en",
+      "source": "/en/",
       "destination": "/en/index.html"
     },
     {
